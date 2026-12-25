@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_AT_Canister_Pure.label>純粋エーテルボンベ</TM_AT_Canister_Pure.label>
+  <TM_AT_Canister_Pure.description>圧縮された純粋エーテルを封入した密閉ボンベ。交易に有利なほか、室内で開けて放出することもできます。</TM_AT_Canister_Pure.description>
+  <TM_AT_Canister_Anima.label>アニマエーテルボンベ</TM_AT_Canister_Anima.label>
+  <TM_AT_Canister_Anima.description>アニマの恩寵を豊富に含む圧縮エーテル。入植者を落ち着かせ、アニマ植物を育みます。</TM_AT_Canister_Anima.description>
+  <TM_AT_Canister_Wild.label>野生エーテルボンベ</TM_AT_Canister_Wild.label>
+  <TM_AT_Canister_Wild.description>圧縮された野生エーテル。呪文の威力を高め、ワイルドブルームの成長を促進します。</TM_AT_Canister_Wild.description>
+  <TM_AT_Canister_Necrotic.label>死霊瘴気ボンベ</TM_AT_Canister_Necrotic.label>
+  <TM_AT_Canister_Necrotic.description>放出すると生存する敵を凍えさせ、味方のシャンブラーとアンデッドを治療します。</TM_AT_Canister_Necrotic.description>
+  <TM_AT_Canister_Void.label>虚空霞ボンベ</TM_AT_Canister_Void.label>
+  <TM_AT_Canister_Void.description>加圧された高濃度の虚空霞。オカルト愛好家に高値で取引され、虚空ツルの生育を促します。</TM_AT_Canister_Void.description>
+  <TM_AT_BottlingPress.label>エーテル充填機</TM_AT_BottlingPress.label>
+  <TM_AT_BottlingPress.description>周囲のエーテルと不純物を吸引し、持ち運び可能なボンベに圧縮充填します。</TM_AT_BottlingPress.description>
+  <TM_AT_ContractBoard.label>ギルド契約掲示板</TM_AT_ContractBoard.label>
+  <TM_AT_ContractBoard.description>現在のエーテル前線に応じたボンベ納入契約を掲示します。Metamagic有効時は「未知のアスペクト」を得るチャンスがあります。</TM_AT_ContractBoard.description>
+</LanguageData>

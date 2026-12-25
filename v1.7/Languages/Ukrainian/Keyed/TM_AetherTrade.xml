@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_AT_ReleaseLabel>Стравити балон</TM_AT_ReleaseLabel>
+  <TM_AT_ReleaseDesc>Відкрити цей балон і випустити стиснений ефір та домішки в приміщення.</TM_AT_ReleaseDesc>
+  <TM_AT_PressProgress>Прогрес стиснення: {0}%</TM_AT_PressProgress>
+  <TM_AT_FulfillLabel>Виконати контракт</TM_AT_FulfillLabel>
+  <TM_AT_FulfillDesc>Поставити {0}x {1} зі складів колонії за {2} срібла (25% шанс на бонусний Невідомий аспект, якщо активний Metamagic).</TM_AT_FulfillDesc>
+  <TM_AT_RefreshLabel>Новий контракт</TM_AT_RefreshLabel>
+  <TM_AT_RefreshDesc>Отримати новий контракт гільдії, узгоджений з активними планетарними фронтами ефіру.</TM_AT_RefreshDesc>
+  <TM_AT_ContractInspect>Контракт: {0}x {1} → {2} срібла</TM_AT_ContractInspect>
+  <TM_AT_ContractMissing>Потрібно {0}x {1} на цій мапі для виконання контракту.</TM_AT_ContractMissing>
+  <TM_AT_ContractDone>Контракт гільдії виконано! Отримано {0} срібла.</TM_AT_ContractDone>
+  <TM_AT_ContractBonusAspect>Контракт гільдії виконано з бонусною реліквією — Невідомим аспектом!</TM_AT_ContractBonusAspect>
+</LanguageData>

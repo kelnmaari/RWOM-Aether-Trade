@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_AT_Canister_Pure.label>балон чистого ефіру</TM_AT_Canister_Pure.label>
+  <TM_AT_Canister_Pure.description>Герметичний балон зі стисненим чистим ефіром. Вигідний для продажу або розгерметизації в приміщенні.</TM_AT_Canister_Pure.description>
+  <TM_AT_Canister_Anima.label>балон ефіру Аніми</TM_AT_Canister_Anima.label>
+  <TM_AT_Canister_Anima.description>Стиснений ефір, насичений благодаттю Аніми. Заспокоює колоністів і живить аніма-флору.</TM_AT_Canister_Anima.description>
+  <TM_AT_Canister_Wild.label>балон дикого ефіру</TM_AT_Canister_Wild.label>
+  <TM_AT_Canister_Wild.description>Стиснений дикий ефір. Посилює міць заклинань і прискорює ріст дикоцвіту.</TM_AT_Canister_Wild.description>
+  <TM_AT_Canister_Necrotic.label>балон некротичних міазм</TM_AT_Canister_Necrotic.label>
+  <TM_AT_Canister_Necrotic.description>Після випуску охолоджує живих ворогів і лікує союзних шамблерів та нежить.</TM_AT_Canister_Necrotic.description>
+  <TM_AT_Canister_Void.label>балон серпанку Порожнечі</TM_AT_Canister_Void.label>
+  <TM_AT_Canister_Void.description>Щільний серпанок Порожнечі під тиском. Цінується окультистами й живить порожнечну лозу.</TM_AT_Canister_Void.description>
+  <TM_AT_BottlingPress.label>ефірний прес</TM_AT_BottlingPress.label>
+  <TM_AT_BottlingPress.description>Відкачує довколишній ефір і домішки у переносні балони.</TM_AT_BottlingPress.description>
+  <TM_AT_ContractBoard.label>дошка контрактів гільдії</TM_AT_ContractBoard.label>
+  <TM_AT_ContractBoard.description>Виставляє контракти на постачання балонів відповідно до поточних фронтів ефіру. За активного Metamagic дає шанс отримати Невідомий аспект.</TM_AT_ContractBoard.description>
+</LanguageData>

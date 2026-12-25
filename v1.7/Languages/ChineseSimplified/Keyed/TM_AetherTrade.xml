@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_AT_ReleaseLabel>释放气罐</TM_AT_ReleaseLabel>
+  <TM_AT_ReleaseDesc>开启此气罐，将其中的压缩以太与杂质释放到房间内。</TM_AT_ReleaseDesc>
+  <TM_AT_PressProgress>压缩进度：{0}%</TM_AT_PressProgress>
+  <TM_AT_FulfillLabel>完成委托</TM_AT_FulfillLabel>
+  <TM_AT_FulfillDesc>从殖民地库存交付 {0}x {1}，获得 {2} 白银（若启用了超魔模块，有 25% 几率额外获得未知星相）。</TM_AT_FulfillDesc>
+  <TM_AT_RefreshLabel>刷新委托</TM_AT_RefreshLabel>
+  <TM_AT_RefreshDesc>根据当前激活的行星以太锋面生成一份新的公会委托。</TM_AT_RefreshDesc>
+  <TM_AT_ContractInspect>委托：{0}x {1} → {2} 白银</TM_AT_ContractInspect>
+  <TM_AT_ContractMissing>本地图需要 {0}x {1} 才能完成委托。</TM_AT_ContractMissing>
+  <TM_AT_ContractDone>公会委托已完成！获得 {0} 白银。</TM_AT_ContractDone>
+  <TM_AT_ContractBonusAspect>公会委托已完成，并额外获得了未知星相遗物！</TM_AT_ContractBonusAspect>
+</LanguageData>

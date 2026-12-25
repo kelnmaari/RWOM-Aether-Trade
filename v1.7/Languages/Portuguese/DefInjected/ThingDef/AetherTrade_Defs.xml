@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_AT_Canister_Pure.label>botija de éter puro</TM_AT_Canister_Pure.label>
+  <TM_AT_Canister_Pure.description>Botija hermética com Éter puro comprimido. Rentável para venda ou libertação numa divisão.</TM_AT_Canister_Pure.description>
+  <TM_AT_Canister_Anima.label>botija de éter de anima</TM_AT_Canister_Anima.label>
+  <TM_AT_Canister_Anima.description>Éter comprimido impregnado de Graça de Anima. Apazigua os colonos e nutre a flora de Anima.</TM_AT_Canister_Anima.description>
+  <TM_AT_Canister_Wild.label>botija de éter selvagem</TM_AT_Canister_Wild.label>
+  <TM_AT_Canister_Wild.description>Éter selvagem comprimido. Amplifica o poder dos feitiços e acelera o crescimento da flor-selvagem.</TM_AT_Canister_Wild.description>
+  <TM_AT_Canister_Necrotic.label>botija de miasma necrótico</TM_AT_Canister_Necrotic.label>
+  <TM_AT_Canister_Necrotic.description>Arrefece inimigos vivos e cura trôpegos e mortos-vivos aliados quando libertada.</TM_AT_Canister_Necrotic.description>
+  <TM_AT_Canister_Void.label>botija de névoa do vazio</TM_AT_Canister_Void.label>
+  <TM_AT_Canister_Void.description>Névoa do Vazio densa sob pressão. Valorizada por ocultistas e nutre a gavinha do vazio.</TM_AT_Canister_Void.description>
+  <TM_AT_BottlingPress.label>prensa de éter</TM_AT_BottlingPress.label>
+  <TM_AT_BottlingPress.description>Comprime o Éter ambiente e respetiva impureza em botijas portáteis.</TM_AT_BottlingPress.description>
+  <TM_AT_ContractBoard.label>quadro de contratos da guilda</TM_AT_ContractBoard.label>
+  <TM_AT_ContractBoard.description>Publica contratos para fornecimento de botijas segundo as frentes de Éter atuais. Com Metamagic ativo oferece hipótese de obter um Aspeto Desconhecido.</TM_AT_ContractBoard.description>
+</LanguageData>

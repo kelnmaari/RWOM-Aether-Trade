@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_AT_Canister_Pure.label>cilindro de éter puro</TM_AT_Canister_Pure.label>
+  <TM_AT_Canister_Pure.description>Um cilindro hermético com Éter puro comprimido. Valioso para venda ou para liberar em uma sala.</TM_AT_Canister_Pure.description>
+  <TM_AT_Canister_Anima.label>cilindro de éter de anima</TM_AT_Canister_Anima.label>
+  <TM_AT_Canister_Anima.description>Éter comprimido saturado com Graça de Anima. Acalma colonos e nutre a flora de Anima.</TM_AT_Canister_Anima.description>
+  <TM_AT_Canister_Wild.label>cilindro de éter selvagem</TM_AT_Canister_Wild.label>
+  <TM_AT_Canister_Wild.description>Éter Selvagem comprimido. Amplia o poder de feitiços e acelera o crescimento de flores-selvagens.</TM_AT_Canister_Wild.description>
+  <TM_AT_Canister_Necrotic.label>cilindro de miasma necrótico</TM_AT_Canister_Necrotic.label>
+  <TM_AT_Canister_Necrotic.description>Resfria inimigos vivos e cura cambaleantes e mortos-vivos aliados ao ser liberado.</TM_AT_Canister_Necrotic.description>
+  <TM_AT_Canister_Void.label>cilindro de névoa do Vazio</TM_AT_Canister_Void.label>
+  <TM_AT_Canister_Void.description>Névoa do Vazio densa sob pressão. Valorizada por ocultistas e nutre gavinhas do vazio.</TM_AT_Canister_Void.description>
+  <TM_AT_BottlingPress.label>prensa de éter</TM_AT_BottlingPress.label>
+  <TM_AT_BottlingPress.description>Extrai o Éter ambiente e sua impureza para dentro de cilindros portáteis.</TM_AT_BottlingPress.description>
+  <TM_AT_ContractBoard.label>quadro de contratos da guilda</TM_AT_ContractBoard.label>
+  <TM_AT_ContractBoard.description>Publica contratos de entrega de cilindros alinhados às frentes de Éter atuais. Com Metamagic ativo, concede chance de obter um Aspecto Desconhecido.</TM_AT_ContractBoard.description>
+</LanguageData>

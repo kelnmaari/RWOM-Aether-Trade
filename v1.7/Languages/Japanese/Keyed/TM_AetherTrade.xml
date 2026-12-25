@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_AT_ReleaseLabel>ボンベを放出</TM_AT_ReleaseLabel>
+  <TM_AT_ReleaseDesc>このボンベの封を開け、圧縮されたエーテルと不純物を室内へ放出します。</TM_AT_ReleaseDesc>
+  <TM_AT_PressProgress>圧縮進捗: {0}%</TM_AT_PressProgress>
+  <TM_AT_FulfillLabel>契約を完了</TM_AT_FulfillLabel>
+  <TM_AT_FulfillDesc>コロニーの在庫から {1} を {0} 個納入してシルバー {2} を得ます（Metamagic有効時は25%の確率で「未知のアスペクト」を追加獲得）。</TM_AT_FulfillDesc>
+  <TM_AT_RefreshLabel>新規契約</TM_AT_RefreshLabel>
+  <TM_AT_RefreshDesc>現在の惑星エーテル前線に連動した新しいギルド契約を取得します。</TM_AT_RefreshDesc>
+  <TM_AT_ContractInspect>契約: {1} ×{0} → シルバー {2}</TM_AT_ContractInspect>
+  <TM_AT_ContractMissing>契約を達成するには、このマップ上に {1} が {0} 個必要です。</TM_AT_ContractMissing>
+  <TM_AT_ContractDone>ギルド契約を達成しました！シルバー {0} を受け取りました。</TM_AT_ContractDone>
+  <TM_AT_ContractBonusAspect>ギルド契約を達成し、報酬として「未知のアスペクト」の遺物を追加獲得しました！</TM_AT_ContractBonusAspect>
+</LanguageData>

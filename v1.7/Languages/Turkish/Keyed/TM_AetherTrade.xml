@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_AT_ReleaseLabel>Tüpü boşalt</TM_AT_ReleaseLabel>
+  <TM_AT_ReleaseDesc>Bu tüpü kırarak aç ve içindeki sıkıştırılmış Eter ile safsızlığı odaya sal.</TM_AT_ReleaseDesc>
+  <TM_AT_PressProgress>Sıkıştırma ilerlemesi: %{0}</TM_AT_PressProgress>
+  <TM_AT_FulfillLabel>Sözleşmeyi tamamla</TM_AT_FulfillLabel>
+  <TM_AT_FulfillDesc>{2} gümüş karşılığında koloni stokundan {0}x {1} teslim et (Metamagic etkinse %25 bonus Bilinmeyen Aspekt şansı).</TM_AT_FulfillDesc>
+  <TM_AT_RefreshLabel>Yeni sözleşme</TM_AT_RefreshLabel>
+  <TM_AT_RefreshDesc>Etkin gezegensel Eter cepheleriyle eşzamanlı yeni bir lonca sözleşmesi oluştur.</TM_AT_RefreshDesc>
+  <TM_AT_ContractInspect>Sözleşme: {0}x {1} → {2} gümüş</TM_AT_ContractInspect>
+  <TM_AT_ContractMissing>Sözleşmeyi tamamlamak için bu haritada {0}x {1} gerekiyor.</TM_AT_ContractMissing>
+  <TM_AT_ContractDone>Lonca sözleşmesi tamamlandı! {0} gümüş teslim edildi.</TM_AT_ContractDone>
+  <TM_AT_ContractBonusAspect>Lonca sözleşmesi bonus Bilinmeyen Aspekt yadigârıyla tamamlandı!</TM_AT_ContractBonusAspect>
+</LanguageData>

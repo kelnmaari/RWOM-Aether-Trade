@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_AT_ReleaseLabel>Vaciar cilindro</TM_AT_ReleaseLabel>
+  <TM_AT_ReleaseDesc>Abre este cilindro y libera su éter presurizado e impureza en la habitación.</TM_AT_ReleaseDesc>
+  <TM_AT_PressProgress>Progreso de compresión: {0}%</TM_AT_PressProgress>
+  <TM_AT_FulfillLabel>Completar contrato</TM_AT_FulfillLabel>
+  <TM_AT_FulfillDesc>Entrega {0}x {1} del inventario de la colonia por {2} de plata (25% de probabilidad de obtener un Aspecto desconocido adicional si Metamagic está activo).</TM_AT_FulfillDesc>
+  <TM_AT_RefreshLabel>Nuevo contrato</TM_AT_RefreshLabel>
+  <TM_AT_RefreshDesc>Genera un nuevo contrato del gremio sincronizado con los frentes planetarios de éter activos.</TM_AT_RefreshDesc>
+  <TM_AT_ContractInspect>Contrato: {0}x {1} → {2} de plata</TM_AT_ContractInspect>
+  <TM_AT_ContractMissing>Necesitas {0}x {1} en este mapa para cumplir el contrato.</TM_AT_ContractMissing>
+  <TM_AT_ContractDone>¡Contrato del gremio cumplido! Se entregaron {0} de plata.</TM_AT_ContractDone>
+  <TM_AT_ContractBonusAspect>¡Contrato del gremio cumplido con una reliquia adicional de Aspecto desconocido!</TM_AT_ContractBonusAspect>
+</LanguageData>

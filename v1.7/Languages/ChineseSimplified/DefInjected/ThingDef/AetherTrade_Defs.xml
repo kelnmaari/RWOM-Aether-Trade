@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_AT_Canister_Pure.label>纯净以太气罐</TM_AT_Canister_Pure.label>
+  <TM_AT_Canister_Pure.description>装有压缩纯净以太的密封气罐。适合出售或在室内释放。</TM_AT_Canister_Pure.description>
+  <TM_AT_Canister_Anima.label>仙灵以太气罐</TM_AT_Canister_Anima.label>
+  <TM_AT_Canister_Anima.description>富含仙灵恩泽的压缩以太。可安抚殖民者并滋养灵树植物。</TM_AT_Canister_Anima.description>
+  <TM_AT_Canister_Wild.label>狂野以太气罐</TM_AT_Canister_Wild.label>
+  <TM_AT_Canister_Wild.description>压缩狂野以太。可增强法术威力并加速狂野花生长。</TM_AT_Canister_Wild.description>
+  <TM_AT_Canister_Necrotic.label>死灵瘴气罐</TM_AT_Canister_Necrotic.label>
+  <TM_AT_Canister_Necrotic.description>释放时可冻伤活体敌人，并治疗友方蹒跚怪与亡灵。</TM_AT_Canister_Necrotic.description>
+  <TM_AT_Canister_Void.label>虚空迷雾气罐</TM_AT_Canister_Void.label>
+  <TM_AT_Canister_Void.description>加压浓缩的虚空迷雾。深受神秘学者青睐，并能滋养虚空藤。</TM_AT_Canister_Void.description>
+  <TM_AT_BottlingPress.label>以太压罐机</TM_AT_BottlingPress.label>
+  <TM_AT_BottlingPress.description>抽取周围的以太及杂质，压缩灌装为便携式气罐。</TM_AT_BottlingPress.description>
+  <TM_AT_ContractBoard.label>公会委托栏</TM_AT_ContractBoard.label>
+  <TM_AT_ContractBoard.description>根据当前以太锋面发布气罐供应委托。启用 Metamagic 时有几率奖励未知星相。</TM_AT_ContractBoard.description>
+</LanguageData>

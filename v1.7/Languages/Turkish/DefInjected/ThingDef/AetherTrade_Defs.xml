@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_AT_Canister_Pure.label>saf eter tüpü</TM_AT_Canister_Pure.label>
+  <TM_AT_Canister_Pure.description>Sıkıştırılmış saf Eter içeren hava geçirmez tüp. Satmak veya bir odada açıp salmak için uygundur.</TM_AT_Canister_Pure.description>
+  <TM_AT_Canister_Anima.label>anima eter tüpü</TM_AT_Canister_Anima.label>
+  <TM_AT_Canister_Anima.description>Anima Lütfu sinmiş sıkıştırılmış Eter. Kolonistleri yatıştırır ve anima bitki örtüsünü besler.</TM_AT_Canister_Anima.description>
+  <TM_AT_Canister_Wild.label>vahşi eter tüpü</TM_AT_Canister_Wild.label>
+  <TM_AT_Canister_Wild.description>Sıkıştırılmış Vahşi Eter. Büyü gücünü artırır ve vahşi çiçeğin büyümesini hızlandırır.</TM_AT_Canister_Wild.description>
+  <TM_AT_Canister_Necrotic.label>nekrotik miazma tüpü</TM_AT_Canister_Necrotic.label>
+  <TM_AT_Canister_Necrotic.description>Salındığında canlı düşmanları üşütür ve dost şamblerler ile ölümsüzleri iyileştirir.</TM_AT_Canister_Necrotic.description>
+  <TM_AT_Canister_Void.label>hiçlik sisi tüpü</TM_AT_Canister_Void.label>
+  <TM_AT_Canister_Void.description>Basınç altında yoğun Hiçlik Sisi. Okültistlerce değer görür ve hiçlik sarmaşığını besler.</TM_AT_Canister_Void.description>
+  <TM_AT_BottlingPress.label>eter presi</TM_AT_BottlingPress.label>
+  <TM_AT_BottlingPress.description>Çevredeki Eteri ve safsızlığı taşınabilir tüplere pompalar.</TM_AT_BottlingPress.description>
+  <TM_AT_ContractBoard.label>lonca sözleşme panosu</TM_AT_ContractBoard.label>
+  <TM_AT_ContractBoard.description>Mevcut Eter cephelerine uygun tüp teslimatı sözleşmeleri yayınlar. Metamagic etkinken Bilinmeyen Aspekt şansı sunar.</TM_AT_ContractBoard.description>
+</LanguageData>
