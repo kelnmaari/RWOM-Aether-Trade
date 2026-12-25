@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_AT_ReleaseLabel>Вскрыть баллон</TM_AT_ReleaseLabel>
+  <TM_AT_ReleaseDesc>Выпустить сжатый эфир и примесь прямо в помещение.</TM_AT_ReleaseDesc>
+  <TM_AT_PressProgress>Сжатие эфира: {0}%</TM_AT_PressProgress>
+  <TM_AT_FulfillLabel>Сдать контракт</TM_AT_FulfillLabel>
+  <TM_AT_FulfillDesc>Передать {0}× {1} со склада колонии за {2} серебра (25% бонус «Неизвестный аспект» с Metamagic).</TM_AT_FulfillDesc>
+  <TM_AT_RefreshLabel>Новый контракт</TM_AT_RefreshLabel>
+  <TM_AT_RefreshDesc>Получить новый контракт гильдии под текущие фронты эфира.</TM_AT_RefreshDesc>
+  <TM_AT_ContractInspect>Контракт: {0}× {1} → {2} серебра</TM_AT_ContractInspect>
+  <TM_AT_ContractMissing>Нужно {0}× {1} на карте для выполнения контракта.</TM_AT_ContractMissing>
+  <TM_AT_ContractDone>Контракт гильдии выполнен! Получено {0} серебра.</TM_AT_ContractDone>
+  <TM_AT_ContractBonusAspect>Контракт выполнен! Бонус: Неизвестный аспект!</TM_AT_ContractBonusAspect>
+</LanguageData>

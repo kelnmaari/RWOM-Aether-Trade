@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_AT_ReleaseLabel>Vent canister</TM_AT_ReleaseLabel>
+  <TM_AT_ReleaseDesc>Crack open this canister and release its compressed Aether and impurity into the room.</TM_AT_ReleaseDesc>
+  <TM_AT_PressProgress>Compression progress: {0}%</TM_AT_PressProgress>
+  <TM_AT_FulfillLabel>Complete contract</TM_AT_FulfillLabel>
+  <TM_AT_FulfillDesc>Deliver {0}x {1} from colony stock for {2} silver (25% bonus Unknown Aspect if Metamagic is active).</TM_AT_FulfillDesc>
+  <TM_AT_RefreshLabel>New contract</TM_AT_RefreshLabel>
+  <TM_AT_RefreshDesc>Roll a new guild contract synced with active planetary Aether fronts.</TM_AT_RefreshDesc>
+  <TM_AT_ContractInspect>Contract: {0}x {1} → {2} silver</TM_AT_ContractInspect>
+  <TM_AT_ContractMissing>Need {0}x {1} on this map to fulfill the contract.</TM_AT_ContractMissing>
+  <TM_AT_ContractDone>Guild contract fulfilled! Delivered {0} silver.</TM_AT_ContractDone>
+  <TM_AT_ContractBonusAspect>Guild contract fulfilled with bonus Unknown Aspect relic!</TM_AT_ContractBonusAspect>
+</LanguageData>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_AT_Canister_Pure.label>баллон чистого эфира</TM_AT_Canister_Pure.label>
+  <TM_AT_Canister_Pure.description>Герметичный баллон со сжатым чистым эфиром. Выгоден для продажи или вскрытия в комнате.</TM_AT_Canister_Pure.description>
+  <TM_AT_Canister_Anima.label>баллон эфира анимы</TM_AT_Canister_Anima.label>
+  <TM_AT_Canister_Anima.description>Сжатый эфир, насыщенный благодатью Анимы. Успокаивает колонистов и питает анима-флору.</TM_AT_Canister_Anima.description>
+  <TM_AT_Canister_Wild.label>баллон дикого эфира</TM_AT_Canister_Wild.label>
+  <TM_AT_Canister_Wild.description>Сжатый дикий эфир. Усиливает мощь заклинаний и ускоряет рост дикоцвета.</TM_AT_Canister_Wild.description>
+  <TM_AT_Canister_Necrotic.label>баллон некротической миазмы</TM_AT_Canister_Necrotic.label>
+  <TM_AT_Canister_Necrotic.description>Охлаждает живых врагов и лечит союзных шаблеров и нежить при выпуске.</TM_AT_Canister_Necrotic.description>
+  <TM_AT_Canister_Void.label>баллон дымки Бездны</TM_AT_Canister_Void.label>
+  <TM_AT_Canister_Void.description>Плотная дымка Бездны под давлением. Ценится оккультистами и питает пустотную лозу.</TM_AT_Canister_Void.description>
+  <TM_AT_BottlingPress.label>эфирный пресс</TM_AT_BottlingPress.label>
+  <TM_AT_BottlingPress.description>Откачивает окружающий эфир и примесь в переносимые баллоны.</TM_AT_BottlingPress.description>
+  <TM_AT_ContractBoard.label>доска контрактов гильдии</TM_AT_ContractBoard.label>
+  <TM_AT_ContractBoard.description>Выставляет контракты на поставку баллонов под текущие фронты эфира. При активном Metamagic даёт шанс на Неизвестный аспект.</TM_AT_ContractBoard.description>
+</LanguageData>

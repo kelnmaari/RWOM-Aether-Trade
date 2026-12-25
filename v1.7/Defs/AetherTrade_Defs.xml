@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef Name="TM_AT_CanisterBase" ParentName="ResourceBase" Abstract="True">
+    <statBases>
+      <MarketValue>85</MarketValue>
+      <Mass>1.2</Mass>
+      <Flammability>0.1</Flammability>
+      <MaxHitPoints>60</MaxHitPoints>
+    </statBases>
+    <stackLimit>25</stackLimit>
+    <thingCategories>
+      <li>Manufactured</li>
+    </thingCategories>
+  </ThingDef>
+
+  <ThingDef ParentName="TM_AT_CanisterBase">
+    <defName>TM_AT_Canister_Pure</defName>
+    <label>pure aether canister</label>
+    <description>A sealed brass-and-glass tank holding compressed pure Aether. Valuable in trade, or crack it open to restore local Aether density.</description>
+    <graphicData>
+      <texPath>Things/Item/AetherTrade/AetherCanister</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <color>(0.78, 0.96, 1.0)</color>
+    </graphicData>
+    <comps>
+      <li Class="TorannMagic.AetherTrade.CompProperties_AetherCanister">
+        <impuritySlot>-1</impuritySlot>
+        <densityBoost>0.95</densityBoost>
+        <impurityAmount>0.0</impurityAmount>
+      </li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="TM_AT_CanisterBase">
+    <defName>TM_AT_Canister_Anima</defName>
+    <label>anima aether canister</label>
+    <description>Compressed Aether rich in Anima Grace. Valuable to healers and traders, or vent it to soothe colonists and nourish Anima flora.</description>
+    <statBases><MarketValue>115</MarketValue></statBases>
+    <graphicData>
+      <texPath>Things/Item/AetherTrade/AetherCanister</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <color>(0.42, 0.95, 0.68)</color>
+    </graphicData>
+    <comps>
+      <li Class="TorannMagic.AetherTrade.CompProperties_AetherCanister">
+        <impuritySlot>2</impuritySlot>
+        <densityBoost>0.65</densityBoost>
+        <impurityAmount>0.75</impurityAmount>
+      </li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="TM_AT_CanisterBase">
+    <defName>TM_AT_Canister_Wild</defName>
+    <label>wild surge canister</label>
+    <description>Crackling compressed Wild Surge vapor. Sought by arcane artificers, or release it to supercharge local spell power and Wildbloom crops.</description>
+    <statBases><MarketValue>110</MarketValue></statBases>
+    <graphicData>
+      <texPath>Things/Item/AetherTrade/AetherCanister</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <color>(0.82, 0.42, 0.98)</color>
+    </graphicData>
+    <comps>
+      <li Class="TorannMagic.AetherTrade.CompProperties_AetherCanister">
+        <impuritySlot>1</impuritySlot>
+        <densityBoost>0.75</densityBoost>
+        <impurityAmount>0.80</impurityAmount>
+      </li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="TM_AT_CanisterBase">
+    <defName>TM_AT_Canister_Necrotic</defName>
+    <label>necrotic miasma canister</label>
+    <description>Pressurized Necrotic Miasma. Prized by necromancers; releasing it chills living foes and mends friendly shamblers and undead.</description>
+    <statBases><MarketValue>105</MarketValue></statBases>
+    <graphicData>
+      <texPath>Things/Item/AetherTrade/AetherCanister</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <color>(0.36, 0.96, 0.34)</color>
+    </graphicData>
+    <comps>
+      <li Class="TorannMagic.AetherTrade.CompProperties_AetherCanister">
+        <impuritySlot>0</impuritySlot>
+        <densityBoost>0.50</densityBoost>
+        <impurityAmount>0.85</impurityAmount>
+      </li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="TM_AT_CanisterBase">
+    <defName>TM_AT_Canister_Void</defName>
+    <label>void haze canister</label>
+    <description>Dense dark Void Haze bottled under pressure. Sells well to occultists, or vent it to unsettle mortals and grow Void Tendrils.</description>
+    <statBases><MarketValue>120</MarketValue></statBases>
+    <graphicData>
+      <texPath>Things/Item/AetherTrade/AetherCanister</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <color>(0.45, 0.52, 0.96)</color>
+    </graphicData>
+    <comps>
+      <li Class="TorannMagic.AetherTrade.CompProperties_AetherCanister">
+        <impuritySlot>3</impuritySlot>
+        <densityBoost>0.30</densityBoost>
+        <impurityAmount>0.85</impurityAmount>
+      </li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="BuildingBase">
+    <defName>TM_AT_BottlingPress</defName>
+    <label>aether bottling press</label>
+    <description>A stone-and-brass compression bench that siphons local ambient Aether and its dominant impurity into sealed portable canisters for trade or tactical release.</description>
+    <thingClass>TorannMagic.AetherTrade.Building_AetherBottlingPress</thingClass>
+    <tickerType>Normal</tickerType>
+    <size>(2,1)</size>
+    <hasInteractionCell>true</hasInteractionCell>
+    <interactionCellOffset>(0,0,-1)</interactionCellOffset>
+    <graphicData>
+      <texPath>Buildings/AetherTrade/AetherBottlingPress</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(2.1,1.15)</drawSize>
+      <shadowData><volume>(1.8,0.5,0.8)</volume></shadowData>
+    </graphicData>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>40</pathCost>
+    <fillPercent>0.5</fillPercent>
+    <statBases>
+      <MaxHitPoints>220</MaxHitPoints>
+      <WorkToBuild>1800</WorkToBuild>
+      <Flammability>0.15</Flammability>
+    </statBases>
+    <costList>
+      <Steel>65</Steel>
+      <RawMagicyte>30</RawMagicyte>
+    </costList>
+    <designationCategory>TM_RWoM</designationCategory>
+  </ThingDef>
+
+  <ThingDef ParentName="BuildingBase">
+    <defName>TM_AT_ContractBoard</defName>
+    <label>guild contract board</label>
+    <description>A carved oak-and-brass arcane notice board posting canister delivery contracts tied to active planetary Aether fronts. Rewards silver and (with RWoM: Metamagic) a chance for an Unknown Aspect.</description>
+    <thingClass>TorannMagic.AetherTrade.Building_GuildContractBoard</thingClass>
+    <size>(2,1)</size>
+    <hasInteractionCell>true</hasInteractionCell>
+    <interactionCellOffset>(0,0,-1)</interactionCellOffset>
+    <graphicData>
+      <texPath>Buildings/AetherTrade/GuildContractBoard</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(2.1,1.15)</drawSize>
+      <shadowData><volume>(1.8,0.5,0.8)</volume></shadowData>
+    </graphicData>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>35</pathCost>
+    <fillPercent>0.45</fillPercent>
+    <statBases>
+      <MaxHitPoints>160</MaxHitPoints>
+      <WorkToBuild>1200</WorkToBuild>
+      <Flammability>0.5</Flammability>
+    </statBases>
+    <costList>
+      <WoodLog>50</WoodLog>
+      <Steel>20</Steel>
+      <RawMagicyte>15</RawMagicyte>
+    </costList>
+    <designationCategory>TM_RWoM</designationCategory>
+  </ThingDef>
+</Defs>

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <name>RWoM: Aether Trade &amp; Guilds</name>
+  <author>HUGINN (RWoM original author: Torann)</author>
+  <packageId>huginn.rwom.aethertrade</packageId>
+  <supportedVersions>
+    <li>1.7</li>
+  </supportedVersions>
+  <modVersion>1.7.2.0</modVersion>
+  <modDependencies>
+    <li>
+      <packageId>brrainz.harmony</packageId>
+      <displayName>Harmony</displayName>
+      <steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl>
+    </li>
+    <li>
+      <packageId>Torann.ARimworldOfMagic</packageId>
+      <displayName>A RimWorld of Magic: Aetheric</displayName>
+      <steamWorkshopUrl>steam://url/CommunityFilePage/3823345404</steamWorkshopUrl>
+    </li>
+  </modDependencies>
+  <loadAfter>
+    <li>brrainz.harmony</li>
+    <li>huginn.rwom.core</li>
+    <li>Torann.ARimworldOfMagic</li>
+    <li>huginn.rwom.metamagic</li>
+  </loadAfter>
+  <description>[b]RWoM: Aether Trade &amp; Guilds[/b] turns Aether Currents and impurities into tradable colony goods and guild contracts:
+[list]
+[*][b]Aether Bottling Press (2x1)[/b]: condenses local ambient Aether and the dominant impurity into sealed portable canisters (Pure, Anima, Wild, Necrotic, Void) — sell them to traders or crack them open inside a room.
+[*][b]Guild Contract Board (2x1)[/b]: posts rotating Aether delivery contracts linked to active planetary fronts in [i]WorldComponent_AetherCurrents[/i]. Rewards silver, mana crystals, and (when [b]RWoM: Metamagic[/b] is installed) a chance for an Unknown Aspect.
+[/list]
+Languages: English, Russian.</description>
+</ModMetaData>
