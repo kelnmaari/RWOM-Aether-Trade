@@ -11,4 +11,6 @@
   <TM_AT_ContractMissing>契約を達成するには、このマップ上に {1} が {0} 個必要です。</TM_AT_ContractMissing>
   <TM_AT_ContractDone>ギルド契約を達成しました！シルバー {0} を受け取りました。</TM_AT_ContractDone>
   <TM_AT_ContractBonusAspect>ギルド契約を達成し、報酬として「未知のアスペクト」の遺物を追加獲得しました！</TM_AT_ContractBonusAspect>
+  <TM_AT_PressLowDensity>キャニスター進捗: {0}%（一時停止 — 環境エーテル {1}% &lt; 35%）</TM_AT_PressLowDensity>
+  <TM_AT_PressProgressSoClose>キャニスター進捗: {0}% — 次: {1}（残り約 {2} 時間）</TM_AT_PressProgressSoClose>
 </LanguageData>

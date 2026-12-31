@@ -11,4 +11,6 @@
   <TM_AT_ContractMissing>Precisa de {0}x {1} neste mapa para concluir o contrato.</TM_AT_ContractMissing>
   <TM_AT_ContractDone>Contrato da guilda concluído! Recebido {0} de prata.</TM_AT_ContractDone>
   <TM_AT_ContractBonusAspect>Contrato da guilda concluído com uma relíquia de Aspecto Desconhecido bônus!</TM_AT_ContractBonusAspect>
+  <TM_AT_PressLowDensity>Progresso da cápsula: {0}% (pausado — éter ambiente {1}% &lt; 35%)</TM_AT_PressLowDensity>
+  <TM_AT_PressProgressSoClose>Progresso da cápsula: {0}% — próxima: {1} (~{2}h restantes)</TM_AT_PressProgressSoClose>
 </LanguageData>

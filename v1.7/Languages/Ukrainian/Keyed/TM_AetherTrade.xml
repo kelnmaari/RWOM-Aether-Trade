@@ -11,4 +11,6 @@
   <TM_AT_ContractMissing>Потрібно {0}x {1} на цій мапі для виконання контракту.</TM_AT_ContractMissing>
   <TM_AT_ContractDone>Контракт гільдії виконано! Отримано {0} срібла.</TM_AT_ContractDone>
   <TM_AT_ContractBonusAspect>Контракт гільдії виконано з бонусною реліквією — Невідомим аспектом!</TM_AT_ContractBonusAspect>
+  <TM_AT_PressLowDensity>Прогрес каністри: {0}% (пауза — фоновий ефір {1}% &lt; 35%)</TM_AT_PressLowDensity>
+  <TM_AT_PressProgressSoClose>Прогрес каністри: {0}% — наст.: {1} (~{2} год лишилося)</TM_AT_PressProgressSoClose>
 </LanguageData>

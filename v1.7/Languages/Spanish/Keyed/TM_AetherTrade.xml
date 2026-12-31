@@ -11,4 +11,6 @@
   <TM_AT_ContractMissing>Necesitas {0}x {1} en este mapa para cumplir el contrato.</TM_AT_ContractMissing>
   <TM_AT_ContractDone>¡Contrato del gremio cumplido! Se entregaron {0} de plata.</TM_AT_ContractDone>
   <TM_AT_ContractBonusAspect>¡Contrato del gremio cumplido con una reliquia adicional de Aspecto desconocido!</TM_AT_ContractBonusAspect>
+  <TM_AT_PressLowDensity>Progreso del contenedor: {0}% (pausado — éter ambiental {1}% &lt; 35%)</TM_AT_PressLowDensity>
+  <TM_AT_PressProgressSoClose>Progreso del contenedor: {0}% — sig.: {1} (~{2} h restantes)</TM_AT_PressProgressSoClose>
 </LanguageData>

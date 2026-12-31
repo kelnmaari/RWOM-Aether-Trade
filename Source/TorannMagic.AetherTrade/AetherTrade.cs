@@ -122,8 +122,31 @@ namespace TorannMagic.AetherTrade
         public override string GetInspectString()
         {
             string baseStr = base.GetInspectString();
-            int pct = Mathf.RoundToInt(100f * progressTicks / CycleTicks);
-            string line = "TM_AT_PressProgress".Translate(pct);
+            int pct = Mathf.Clamp(Mathf.RoundToInt(100f * progressTicks / CycleTicks), 0, 100);
+            float hoursLeft = Mathf.Max(0f, (CycleTicks - progressTicks) / 2500f);
+
+            string line;
+            if (Spawned && Map != null)
+            {
+                LocalAetherCellSample s = MapComponent_AetherFlow.For(Map)?.SampleCell(Position) ?? default;
+                int domSlot = s.DominantImpurity(out float domStr);
+                string nextDef = (domSlot >= 0 && domStr >= 0.15f) ? domSlot switch
+                {
+                    TMAetherImpurityRegistry.SlotNecrotic => "TM_AT_Canister_Necrotic",
+                    TMAetherImpurityRegistry.SlotWildSurge => "TM_AT_Canister_Wild",
+                    TMAetherImpurityRegistry.SlotAnimaGrace => "TM_AT_Canister_Anima",
+                    TMAetherImpurityRegistry.SlotVoidHaze => "TM_AT_Canister_Void",
+                    _ => "TM_AT_Canister_Pure"
+                } : "TM_AT_Canister_Pure";
+                string nextLabel = DefDatabase<ThingDef>.GetNamedSilentFail(nextDef)?.label ?? nextDef;
+                line = s.Density < 0.35f
+                    ? "TM_AT_PressLowDensity".Translate(pct, (s.Density * 100f).ToString("F0"))
+                    : "TM_AT_PressProgressSoClose".Translate(pct, nextLabel, hoursLeft.ToString("F1"));
+            }
+            else
+            {
+                line = "TM_AT_PressProgress".Translate(pct);
+            }
             return string.IsNullOrEmpty(baseStr) ? line : baseStr + "\n" + line;
         }
     }

@@ -11,4 +11,6 @@
   <TM_AT_ContractMissing>Need {0}x {1} on this map to fulfill the contract.</TM_AT_ContractMissing>
   <TM_AT_ContractDone>Guild contract fulfilled! Delivered {0} silver.</TM_AT_ContractDone>
   <TM_AT_ContractBonusAspect>Guild contract fulfilled with bonus Unknown Aspect relic!</TM_AT_ContractBonusAspect>
+  <TM_AT_PressLowDensity>Canister progress: {0}% (paused — ambient Aether {1}% &lt; 35%)</TM_AT_PressLowDensity>
+  <TM_AT_PressProgressSoClose>Canister progress: {0}% — next: {1} (~{2}h left)</TM_AT_PressProgressSoClose>
 </LanguageData>

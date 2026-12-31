@@ -11,4 +11,6 @@
   <TM_AT_ContractMissing>本地图需要 {0}x {1} 才能完成委托。</TM_AT_ContractMissing>
   <TM_AT_ContractDone>公会委托已完成！获得 {0} 白银。</TM_AT_ContractDone>
   <TM_AT_ContractBonusAspect>公会委托已完成，并额外获得了未知星相遗物！</TM_AT_ContractBonusAspect>
+  <TM_AT_PressLowDensity>容器进度：{0}%（已暂停——环境以太 {1}% &lt; 35%）</TM_AT_PressLowDensity>
+  <TM_AT_PressProgressSoClose>容器进度：{0}% — 下一个：{1}（约剩 {2} 小时）</TM_AT_PressProgressSoClose>
 </LanguageData>
