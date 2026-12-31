@@ -13,4 +13,8 @@
   <TM_AT_ContractBonusAspect>¡Contrato del gremio cumplido con una reliquia adicional de Aspecto desconocido!</TM_AT_ContractBonusAspect>
   <TM_AT_PressLowDensity>Progreso del contenedor: {0}% (pausado — éter ambiental {1}% &lt; 35%)</TM_AT_PressLowDensity>
   <TM_AT_PressProgressSoClose>Progreso del contenedor: {0}% — sig.: {1} (~{2} h restantes)</TM_AT_PressProgressSoClose>
+  <TM_AT_OverchargeLabel>Sobrecargar prensa</TM_AT_OverchargeLabel>
+  <TM_AT_OverchargeDesc>Duplica la velocidad con un 30% de probabilidad de un bote extra, pero añade un 20% de fuga de impurezas.</TM_AT_OverchargeDesc>
+  <TM_AT_OverchargeLeak>¡La prensa filtró impurezas de éter durante la sobrecarga!</TM_AT_OverchargeLeak>
+  <TM_AT_OverchargeActive>Sobrecarga: ACTIVA (×2 vel., 30% extra, 20% riesgo fuga)</TM_AT_OverchargeActive>
 </LanguageData>

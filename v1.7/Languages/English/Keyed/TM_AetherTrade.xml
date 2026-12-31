@@ -13,4 +13,8 @@
   <TM_AT_ContractBonusAspect>Guild contract fulfilled with bonus Unknown Aspect relic!</TM_AT_ContractBonusAspect>
   <TM_AT_PressLowDensity>Canister progress: {0}% (paused — ambient Aether {1}% &lt; 35%)</TM_AT_PressLowDensity>
   <TM_AT_PressProgressSoClose>Canister progress: {0}% — next: {1} (~{2}h left)</TM_AT_PressProgressSoClose>
+  <TM_AT_OverchargeLabel>Overcharge press</TM_AT_OverchargeLabel>
+  <TM_AT_OverchargeDesc>Doubles bottling speed with a 30% chance for a bonus canister, but adds a 20% chance to leak impurity into the room.</TM_AT_OverchargeDesc>
+  <TM_AT_OverchargeLeak>Bottling press leaked volatile Aether impurity during overcharge!</TM_AT_OverchargeLeak>
+  <TM_AT_OverchargeActive>Overcharge: ON (2x speed, 30% bonus canister, 20% leak risk)</TM_AT_OverchargeActive>
 </LanguageData>

@@ -13,4 +13,8 @@
   <TM_AT_ContractBonusAspect>公会委托已完成，并额外获得了未知星相遗物！</TM_AT_ContractBonusAspect>
   <TM_AT_PressLowDensity>容器进度：{0}%（已暂停——环境以太 {1}% &lt; 35%）</TM_AT_PressLowDensity>
   <TM_AT_PressProgressSoClose>容器进度：{0}% — 下一个：{1}（约剩 {2} 小时）</TM_AT_PressProgressSoClose>
+  <TM_AT_OverchargeLabel>过载加压</TM_AT_OverchargeLabel>
+  <TM_AT_OverchargeDesc>灌装速度翻倍并有30%概率产出额外罐体，但有20%概率向室内泄漏杂质。</TM_AT_OverchargeDesc>
+  <TM_AT_OverchargeLeak>灌装机在过载时泄漏了以太杂质！</TM_AT_OverchargeLeak>
+  <TM_AT_OverchargeActive>过载：开启（2倍速，30%额外罐，20%泄漏风险）</TM_AT_OverchargeActive>
 </LanguageData>

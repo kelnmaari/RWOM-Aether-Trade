@@ -13,4 +13,8 @@
   <TM_AT_ContractBonusAspect>Контракт выполнен! Бонус: Неизвестный аспект!</TM_AT_ContractBonusAspect>
   <TM_AT_PressLowDensity>Прогресс канистры: {0}% (пауза — фоновый эфир {1}% &lt; 35%)</TM_AT_PressLowDensity>
   <TM_AT_PressProgressSoClose>Прогресс канистры: {0}% — след.: {1} (~{2} ч осталось)</TM_AT_PressProgressSoClose>
+  <TM_AT_OverchargeLabel>Перегрузка пресса</TM_AT_OverchargeLabel>
+  <TM_AT_OverchargeDesc>Удваивает скорость закатки с шансом 30% на вторую канистру, но с шансом 20% выпускает примесь в помещение.</TM_AT_OverchargeDesc>
+  <TM_AT_OverchargeLeak>Пресс для закатки допустил утечку примеси при перегрузке!</TM_AT_OverchargeLeak>
+  <TM_AT_OverchargeActive>Перегрузка: ВКЛ (×2 скорость, 30% бонус, 20% риск утечки)</TM_AT_OverchargeActive>
 </LanguageData>

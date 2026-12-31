@@ -13,4 +13,8 @@
   <TM_AT_ContractBonusAspect>Contrato da guilda concluído com bónus de relíquia de Aspeto Desconhecido!</TM_AT_ContractBonusAspect>
   <TM_AT_PressLowDensity>Progresso da cápsula: {0}% (em pausa — éter ambiente {1}% &lt; 35%)</TM_AT_PressLowDensity>
   <TM_AT_PressProgressSoClose>Progresso da cápsula: {0}% — próxima: {1} (~{2}h restantes)</TM_AT_PressProgressSoClose>
+  <TM_AT_OverchargeLabel>Sobrecarregar prensa</TM_AT_OverchargeLabel>
+  <TM_AT_OverchargeDesc>Duplica a velocidade com 30% de hipótese de um frasco extra, mas adiciona 20% de fuga de impurezas.</TM_AT_OverchargeDesc>
+  <TM_AT_OverchargeLeak>A prensa libertou impurezas de éter durante a sobrecarga!</TM_AT_OverchargeLeak>
+  <TM_AT_OverchargeActive>Sobrecarga: ATIVA (×2 vel., 30% extra, 20% risco fuga)</TM_AT_OverchargeActive>
 </LanguageData>

@@ -13,4 +13,8 @@
   <TM_AT_ContractBonusAspect>ギルド契約を達成し、報酬として「未知のアスペクト」の遺物を追加獲得しました！</TM_AT_ContractBonusAspect>
   <TM_AT_PressLowDensity>キャニスター進捗: {0}%（一時停止 — 環境エーテル {1}% &lt; 35%）</TM_AT_PressLowDensity>
   <TM_AT_PressProgressSoClose>キャニスター進捗: {0}% — 次: {1}（残り約 {2} 時間）</TM_AT_PressProgressSoClose>
+  <TM_AT_OverchargeLabel>過負荷加圧</TM_AT_OverchargeLabel>
+  <TM_AT_OverchargeDesc>充填速度が2倍になり30%で追加キャニスターを得るが、20%で不純物が室内へ漏れる。</TM_AT_OverchargeDesc>
+  <TM_AT_OverchargeLeak>充填プレスが過負荷でエーテル不純物を漏出した！</TM_AT_OverchargeLeak>
+  <TM_AT_OverchargeActive>過負荷：オン（2倍速・30%追加・20%漏出危険）</TM_AT_OverchargeActive>
 </LanguageData>

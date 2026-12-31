@@ -56,13 +56,18 @@ namespace TorannMagic.AetherTrade
     public class Building_AetherBottlingPress : Building
     {
         private int progressTicks;
+        private bool overcharge;
         private const int CycleTicks = 15000; // ~4 in-game hours per canister
         public int ProgressTicks => progressTicks;
+        public bool Overcharge => overcharge;
+
+        public void SetOvercharge(bool active) => overcharge = active;
 
         public override void ExposeData()
         {
             base.ExposeData();
             Scribe_Values.Look(ref progressTicks, "progressTicks", 0);
+            Scribe_Values.Look(ref overcharge, "overcharge", false);
         }
 
         protected override void Tick()
@@ -78,11 +83,11 @@ namespace TorannMagic.AetherTrade
             LocalAetherCellSample s = flow.SampleCell(Position);
             if (s.Density < 0.35f) return;
 
-            progressTicks += 250;
+            progressTicks += overcharge ? 500 : 250;
             if (progressTicks >= CycleTicks)
             {
                 progressTicks = 0;
-                ProduceCanister(solver, s);
+                ProduceCanister(solver, s, overcharge);
             }
         }
 
@@ -92,10 +97,10 @@ namespace TorannMagic.AetherTrade
             var flow = MapComponent_AetherFlow.For(Map);
             var solver = flow?.Solver;
             if (solver == null || !solver.InBounds(Position.x, Position.z)) return null;
-            return ProduceCanister(solver, flow.SampleCell(Position));
+            return ProduceCanister(solver, flow.SampleCell(Position), overcharge);
         }
 
-        private Thing ProduceCanister(ViscousAetherSolver solver, LocalAetherCellSample s)
+        private Thing ProduceCanister(ViscousAetherSolver solver, LocalAetherCellSample s, bool isOvercharged, float? forcedRoll = null)
         {
             int idx = solver.CellToIndex(Position.x, Position.z);
             int domSlot = s.DominantImpurity(out float domStr);
@@ -114,9 +119,40 @@ namespace TorannMagic.AetherTrade
 
             ThingDef d = DefDatabase<ThingDef>.GetNamedSilentFail(defName);
             if (d == null) return null;
+            IntVec3 dropCell = InteractionCell.InBounds(Map) ? InteractionCell : Position;
             Thing can = ThingMaker.MakeThing(d);
-            GenPlace.TryPlaceThing(can, InteractionCell.InBounds(Map) ? InteractionCell : Position, Map, ThingPlaceMode.Near);
+            GenPlace.TryPlaceThing(can, dropCell, Map, ThingPlaceMode.Near);
+
+            if (isOvercharged)
+            {
+                float r = forcedRoll ?? Rand.Value;
+                if (r < 0.30f)
+                {
+                    Thing bonus = ThingMaker.MakeThing(d);
+                    GenPlace.TryPlaceThing(bonus, dropCell, Map, ThingPlaceMode.Near);
+                }
+                else if (r >= 0.80f)
+                {
+                    int leakSlot = domSlot >= 0 ? domSlot : TMAetherImpurityRegistry.SlotWildSurge;
+                    solver.AddImpurityImmediate(idx, leakSlot, 0.25f);
+                    FleckMaker.ThrowDustPuffThick(Position.ToVector3Shifted(), Map, 1.8f, new Color(0.85f, 0.35f, 0.95f, 0.7f));
+                    Messages.Message("TM_AT_OverchargeLeak".Translate(), this, MessageTypeDefOf.NegativeEvent, false);
+                }
+            }
             return can;
+        }
+
+        public override IEnumerable<Gizmo> GetGizmos()
+        {
+            foreach (var g in base.GetGizmos()) yield return g;
+            yield return new Command_Toggle
+            {
+                defaultLabel = "TM_AT_OverchargeLabel".Translate(),
+                defaultDesc = "TM_AT_OverchargeDesc".Translate(),
+                icon = TexCommand.DesirePower,
+                isActive = () => overcharge,
+                toggleAction = () => overcharge = !overcharge
+            };
         }
 
         public override string GetInspectString()
@@ -147,6 +183,8 @@ namespace TorannMagic.AetherTrade
             {
                 line = "TM_AT_PressProgress".Translate(pct);
             }
+            if (overcharge)
+                line += "\n" + "TM_AT_OverchargeActive".Translate();
             return string.IsNullOrEmpty(baseStr) ? line : baseStr + "\n" + line;
         }
     }
@@ -175,10 +213,43 @@ namespace TorannMagic.AetherTrade
             Scribe_Values.Look(ref lastRefreshTick, "lastRefreshTick", -99999);
         }
 
+        private static readonly (string defName, int minCount, int maxCount, int unitSilver)[] CrossAddonOrders =
+        {
+            ("TM_AE_QuicksilverDew", 1, 2, 155),
+            ("TM_AE_SolventResin", 2, 4, 90),
+            ("TM_AR_SealedRelic", 1, 1, 380),
+            ("TM_AM_AmberStabilizer", 1, 2, 165),
+            ("TM_EA_Crystal_Fire", 1, 2, 155),
+            ("TM_EA_Crystal_Frost", 1, 2, 155),
+            ("TM_EA_Crystal_Lightning", 1, 2, 155),
+            ("TM_EA_Crystal_Gale", 1, 2, 155)
+        };
+
         public void RefreshContract()
         {
             lastRefreshTick = Find.TickManager?.TicksGame ?? 0;
+
+            // Optional ~30% chance to roll a cross-addon guild order when compatible addons are active.
+            if (Rand.Chance(0.30f))
+            {
+                var available = new List<(string defName, int minCount, int maxCount, int unitSilver)>();
+                for (int i = 0; i < CrossAddonOrders.Length; i++)
+                {
+                    if (DefDatabase<ThingDef>.GetNamedSilentFail(CrossAddonOrders[i].defName) != null)
+                        available.Add(CrossAddonOrders[i]);
+                }
+                if (available.Count > 0)
+                {
+                    var pick = available[Rand.Range(0, available.Count)];
+                    requestedDefName = pick.defName;
+                    requestedCount = Rand.RangeInclusive(pick.minCount, pick.maxCount);
+                    silverReward = requestedCount * pick.unitSilver;
+                    return;
+                }
+            }
+
             var wc = Find.World?.GetComponent<WorldComponent_AetherCurrents>();
+            bool frontMatched = false;
             if (wc?.ActiveFronts != null && wc.ActiveFronts.Count > 0)
             {
                 var front = wc.ActiveFronts[Rand.Range(0, wc.ActiveFronts.Count)];
@@ -189,6 +260,7 @@ namespace TorannMagic.AetherTrade
                     AetherFrontKind.ImpurityPlume => Rand.Bool ? "TM_AT_Canister_Necrotic" : "TM_AT_Canister_Anima",
                     _ => "TM_AT_Canister_Pure"
                 };
+                frontMatched = true;
             }
             else
             {
@@ -196,7 +268,8 @@ namespace TorannMagic.AetherTrade
                 requestedDefName = pool[Rand.Range(0, pool.Length)];
             }
             requestedCount = Rand.RangeInclusive(1, 3);
-            silverReward = requestedCount * (requestedDefName == "TM_AT_Canister_Pure" ? 130 : 165);
+            int baseReward = requestedCount * (requestedDefName == "TM_AT_Canister_Pure" ? 130 : 165);
+            silverReward = frontMatched ? Mathf.RoundToInt(baseReward * 1.25f) : baseReward;
         }
 
         public bool TryFulfillContract()

@@ -13,4 +13,8 @@
   <TM_AT_ContractBonusAspect>Lonca sözleşmesi bonus Bilinmeyen Aspekt yadigârıyla tamamlandı!</TM_AT_ContractBonusAspect>
   <TM_AT_PressLowDensity>Kapsül ilerlemesi: {0}% (duraklatıldı — ortam eteri {1}% &lt; 35%)</TM_AT_PressLowDensity>
   <TM_AT_PressProgressSoClose>Kapsül ilerlemesi: {0}% — sonraki: {1} (~{2} sa kaldı)</TM_AT_PressProgressSoClose>
+  <TM_AT_OverchargeLabel>Presi aşırı yükle</TM_AT_OverchargeLabel>
+  <TM_AT_OverchargeDesc>Dolum hızını ikiye katlar ve %30 ek tüp şansı verir, ancak odaya %20 safsızlık sızdırma riski ekler.</TM_AT_OverchargeDesc>
+  <TM_AT_OverchargeLeak>Dolum presi aşırı yükleme sırasında eter safsızlığı sızdırdı!</TM_AT_OverchargeLeak>
+  <TM_AT_OverchargeActive>Aşırı yük: AÇIK (2× hız, %30 bonus, %20 sızıntı riski)</TM_AT_OverchargeActive>
 </LanguageData>
